@@ -1,10 +1,10 @@
 ### **Submitted By:**
-**Sai Sampath Kumar Raigiri**
-**Class ID: 32**
-**Anvesh Mandadi**
-**Class ID: 24**
-**Pavankumar Manchala**
-**Class ID: 22**
+
+**Sai Sampath Kumar Raigiri (32)**
+
+**Anvesh Mandadi (24)**
+
+**Pavankumar Manchala (22)**
 
 ## **Tasks:**
 1. Suppose you have a list of tuples as follows:
